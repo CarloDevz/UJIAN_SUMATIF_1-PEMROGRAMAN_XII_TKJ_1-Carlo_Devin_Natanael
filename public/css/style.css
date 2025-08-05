@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Roboto', sans-serif;
+}
+ 
+body {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height: 100vh;
+}
+ 
+img {
+    width: 100px;
+    border-radius: 50% ;
+}
+ 
+.student-detail {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    padding:2rem;
+    justify-content: center;
+    align-items: center;
+    border:1px solid black;
+    border-radius: 10px;
+    width: 50rem;
+    background-color:#F5F5F5;
+}
+ 
+.card {
+    display: flex;
+}
+ 
+.button {
+    display: flex;
+    gap: 2rem;
+}
+ 
+button {
+    padding:15px ;
+    border-radius: 10px;
+    border:1px solid black;
+    background-color: white;
+}
+ 
